@@ -2,7 +2,7 @@
 
 A custom Home Assistant integration for **Prana Air air-quality monitors**.
 
-This integration receives the data sent by the Prana Air device to AQI.IN and exposes the measurements as Home Assistant entities.
+This integration receives the data sent by the Prana Air device to [AQI.IN](https://www.aqi.in/community-air-quality-monitoring) and exposes the measurements as Home Assistant entities.
 
 > **Note:** This is an unofficial custom integration and is not affiliated with or endorsed by Prana Air or AQI.IN.
 
